@@ -346,7 +346,7 @@
 - [Art. 300. · Estinzione delle misure per effetto della pronuncia di determinate sentenze](art-300.md)
 - [Art. 301. · Estinzione di misure disposte per esigenze probatorie](art-301.md)
 - [Art. 302. · Estinzione della custodia per omesso interrogatorio della persona in stato di custodia cautelare](art-302.md)
-- [Art. 303.](art-303.md)
+- [Art. 303. · Termini di durata massima della custodia cautelare](art-303.md)
 - [Art. 304. · Sospensione dei termini di durata massima della custodia cautelare](art-304.md)
 - [Art. 305. · Proroga della custodia cautelare](art-305.md)
 - [Art. 306. · Provvedimenti conseguenti alla estinzione delle misure](art-306.md)
