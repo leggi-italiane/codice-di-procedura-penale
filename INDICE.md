@@ -309,6 +309,7 @@
 - [Art. 265. · Spese relative al sequestro penale](art-265.md)
 - [Capo IV INTERCETTAZIONI DI CONVERSAZIONI O COMUNICAZIONI](altro/chp_XXXVII.md)
 - [Art. 266. · Limiti di ammissibilita'](art-266.md)
+- [Art. 266-bis.](art-266-bis.md)
 - [Art. 267. · Presupposti e forme del provvedimento](art-267.md)
 - [Art. 268. · Esecuzione delle operazioni](art-268.md)
 - [Art. 269. · Conservazione della documentazione](art-269.md)
