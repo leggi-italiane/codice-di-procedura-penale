@@ -764,7 +764,7 @@
 - [Art. 654. · Efficacia della sentenza penale di condanna o di assoluzione in altri giudizi civili o amministrativi](art-654.md)
 - [Titolo II ESECUZIONE DEI PROVVEDIMENTI GIURISDIZIONALI](altro/chp_LXXXVII.md)
 - [Art. 655. · Funzioni del pubblico ministero](art-655.md)
-- [Art. 656. · Esecuzione delle pene detentive](art-656.md)
+- [Art. 656.](art-656.md)
 - [Art. 657. · Computo della custodia cautelare e delle pene espiate senza titolo](art-657.md)
 - [Art. 658. · Esecuzione delle misure di sicurezza ordinate con sentenza](art-658.md)
 - [Art. 659. · Esecuzione di provvedimenti del giudice di sorveglianza](art-659.md)
