@@ -331,6 +331,7 @@
 - [Art. 273. · Condizioni generali di applicabilita' delle misure](art-273.md)
 - [Art. 274. · Esigenze cautelari](art-274.md)
 - [Art. 275. · Criteri di scelta delle misure](art-275.md)
+- [Art. 275-bis.](art-275-bis.md)
 - [Art. 276. · Provvedimenti in caso di trasgressione alle prescrizioni imposte](art-276.md)
 - [Art. 277. · Salvaguardia dei diritti della persona sottoposta a misure cautelari](art-277.md)
 - [Art. 278. · Determinazione della pena agli effetti dell'applicazione delle misure](art-278.md)
