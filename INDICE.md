@@ -331,6 +331,7 @@
 - [Art. 284. · Arresti domiciliari](art-284.md)
 - [Art. 285. · Custodia cautelare in carcere](art-285.md)
 - [Art. 286. · Custodia cautelare in luogo di cura](art-286.md)
+- [Art. 286-bis.](art-286-bis.md)
 - [Capo III MISURE INTERDITTIVE](altro/chp_XL.md)
 - [Art. 287. · Condizioni di applicabilita' delle misure interdittive](art-287.md)
 - [Art. 288. · Sospensione dall'esercizio della potesta' dei genitori](art-288.md)
