@@ -229,7 +229,7 @@
 - [Art. 188. · Liberta' morale della persona nell'assunzione della prova](art-188.md)
 - [Art. 189. · Prove non disciplinate dalla legge](art-189.md)
 - [Art. 190. · Diritto alla prova](art-190.md)
-- [Art. 190-bis.](art-190-bis.md)
+- [Art. 190-bis. · Requisiti della prova in casi particolari](art-190-bis.md)
 - [Art. 191. · Prove illegittimamente acquisite](art-191.md)
 - [Art. 192. · Valutazione della prova](art-192.md)
 - [Art. 193. · Limiti di prova stabiliti dalle leggi civili](art-193.md)
