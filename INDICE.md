@@ -864,6 +864,8 @@
 - [Art. 724. · Procedimento in sede giurisdizionale](art-724.md)
 - [Art. 725. · Esecuzione delle rogatorie](art-725.md)
 - [Art. 726. · Citazione di testimoni a richiesta dell'autorita' straniera](art-726.md)
+- [Art. 726-bis.](art-726-bis.md)
+- [Art. 726-ter.](art-726-ter.md)
 - [Capo II ROGATORIE ALL'ESTERO](altro/chp_XCVIII.md)
 - [Art. 727. · Trasmissione di rogatorie ad autorita' straniere](art-727.md)
 - [Art. 728. · Immunita' temporanea della persona citata](art-728.md)
