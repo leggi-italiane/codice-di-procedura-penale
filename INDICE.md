@@ -65,7 +65,7 @@
 - [Art. 49. · Nuova richiesta di rimessione](art-049.md)
 - [Titolo II PUBBLICO MINISTERO](altro/chp_XIII.md)
 - [Art. 50. · Azione penale](art-050.md)
-- [Art. 51. · Uffici del pubblico ministero](art-051.md)
+- [Art. 51. · Uffici del pubblico ministero - Attribuzioni del procuratore della Repubblica distrettuale](art-051.md)
 - [Art. 52. · Astensione](art-052.md)
 - [Art. 53. · Autonomia del pubblico ministero nell'udienza Casi di sostituzione](art-053.md)
 - [Art. 54. · Contrasti negativi tra pubblici ministeri](art-054.md)
