@@ -630,7 +630,7 @@
 - [Titolo II INDAGINI PRELIMINARI](altro/chp_LXXVI.md)
 - [Art. 551. · Incidente probatorio](art-551.md)
 - [Art. 552. · Provvedimenti del giudice](art-552.md)
-- [Art. 553. · Termini di durata delle indagini preliminari](art-553.md)
+- [Art. 553.](art-553.md)
 - [Art. 554. · Chiusura delle indagini preliminari](art-554.md)
 - [Titolo III ATTI INTRODUTTIVI DEL GIUDIZIO](altro/chp_LXXVII.md)
 - [Art. 555. · Decreto di citazione a giudizio](art-555.md)
