@@ -526,6 +526,7 @@
 - [Libro VI PROCEDIMENTI SPECIALI Titolo I GIUDIZIO ABBREVIATO](altro/chp_LX.md)
 - [Art. 438.](art-438.md)
 - [Art. 441. · (Svolgimento del giudizio abbreviato)](art-441.md)
+- [Art. 441-bis.](art-441-bis.md)
 - [Art. 442.](art-442.md)
 - [Art. 443. · Limiti all'appello](art-443.md)
 - [Titolo II APPLICAZIONE DELLA PENA SU RICHIESTA DELLE PARTI](altro/chp_LXI.md)

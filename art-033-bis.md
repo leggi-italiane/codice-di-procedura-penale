@@ -34,4 +34,4 @@ p) delitti previsti dall'articolo 6, commi 3 e 4, del decreto-legge 26 aprile 19
 
 q) delitti previsti dall'articolo 10 della legge 18 novembre 1995, n. 496, in materia di produzione e uso di armi chimiche.
 
-2. Sono attribuiti altresi' al tribunale in composizione collegiale, salva la disposizione dell'articolo 33-ter, comma 1, i delitti puniti con la pena della reclusione superiore nel massimo a dieci anni. Per la determinazione della pena si osservano le disposizioni dell'articolo 4.
+2. Sono attribuiti altresi' al tribunale in composizione collegiale, salva la disposizione dell'articolo 33-ter, comma 1, i delitti puniti con la pena della reclusione superiore nel massimo a dieci anni , anche nell'ipotesi del tentativo . Per la determinazione della pena si osservano le disposizioni dell'articolo 4.
