@@ -361,7 +361,7 @@
 - [Art. 308. · Termini di durata massima delle misure diverse dalla custodia cautelare](art-308.md)
 - [Capo VI IMPUGNAZIONI](altro/chp_XLIII.md)
 - [Art. 309. · Riesame delle ordinanze che dispongono una misura coercitiva](art-309.md)
-- [Art. 310. · Appello](art-310.md)
+- [Art. 310. · A p p e l l o](art-310.md)
 - [Art. 311. · Ricorso per cassazione](art-311.md)
 - [Capo VII APPLICAZIONE PROVVISORIA DI MISURE DI SICUREZZA](altro/chp_XLIV.md)
 - [Art. 312. · Condizioni di applicabilita'](art-312.md)
