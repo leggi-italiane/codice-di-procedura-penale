@@ -593,7 +593,7 @@
 - [Art. 512. · Lettura di atti per sopravvenuta impossibilita' di ripetizione](art-512.md)
 - [Art. 512-bis.](art-512-bis.md)
 - [art. 513](art-513.md)
-- [Art. 514. · Letture vietate](art-514.md)
+- [Art. 514. · (Letture vietate ).](art-514.md)
 - [Art. 515. · Allegazione di atti al fascicolo per il dibattimento](art-515.md)
 - [Capo IV NUOVE CONTESTAZIONI](altro/chp_LXVIII.md)
 - [Art. 516. · Modifica della imputazione](art-516.md)
