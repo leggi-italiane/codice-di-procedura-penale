@@ -538,7 +538,7 @@
 - [Art. 436. · Provvedimenti del giudice](art-436.md)
 - [Art. 437. · Ricorso per cassazione](art-437.md)
 - [Libro VI PROCEDIMENTI SPECIALI Titolo I GIUDIZIO ABBREVIATO](altro/chp_LXI.md)
-- [Art. 438.](art-438.md)
+- [Art. 438. · Presupposti del giudizio abbreviato](art-438.md)
 - [Art. 441. · (Svolgimento del giudizio abbreviato)](art-441.md)
 - [Art. 441-bis.](art-441-bis.md)
 - [Art. 442.](art-442.md)
