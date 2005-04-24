@@ -847,7 +847,7 @@
 - [Capo II ESTRADIZIONE DALL'ESTERO](altro/chp_XCVI.md)
 - [Art. 720. · Domanda di estradizione](art-720.md)
 - [Art. 721. · Principio di specialita'](art-721.md)
-- [Art. 722. · (Custodia cautelare all'estero)](art-722.md)
+- [Art. 722.](art-722.md)
 - [Titolo III ROGATORIE INTERNAZIONALI Capo I ROGATORIE DALL'ESTERO](altro/chp_XCVII.md)
 - [Art. 723. · Poteri del ministro di grazia e giustizia](art-723.md)
 - [Art. 724. · Procedimento in sede giurisdizionale](art-724.md)
