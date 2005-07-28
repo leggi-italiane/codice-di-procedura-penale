@@ -95,6 +95,7 @@
 - [Art. 64. · Regole generali per l'interrogatorio](art-064.md)
 - [Art. 65. · Interrogatorio nel merito](art-065.md)
 - [Art. 66. · Verifica dell'identita' personale dell'imputato](art-066.md)
+- [Art. 66-bis. · Verifica dei procedimenti a carico dell'imputato](art-066-bis.md)
 - [Art. 67. · Incertezza sull'eta' dell'imputato](art-067.md)
 - [Art. 68. · Errore sull'identita' fisica dell'imputato](art-068.md)
 - [Art. 69. · Morte dell'imputato](art-069.md)
