@@ -291,7 +291,7 @@
 - [Art. 238.](art-238.md)
 - [Art. 238-bis.](art-238-bis.md)
 - [Art. 239. · Accertamento della provenienza dei documenti](art-239.md)
-- [Art. 240. · Documenti anonimi](art-240.md)
+- [Art. 240.](art-240.md)
 - [Art. 241. · Documenti falsi](art-241.md)
 - [Art. 242. · Traduzione di documenti Trascrizione di nastri magnetofonici](art-242.md)
 - [Art. 243. · Rilascio di copie](art-243.md)
