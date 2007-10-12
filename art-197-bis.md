@@ -1,8 +1,6 @@
 ## Art. 197-bis.
 
-(Persone imputate o giudicare in un procedimento
-
-connesso o per reato collegato che assumono l'ufficio di testimone).
+(Persone imputate o giudicare in un procedimento connesso o per reato collegato che assumono l'ufficio di testimone).
 
 1. L'imputato in un procedimento connesso ai sensi dell'articolo 12 o di un reato collegato a norma dell'articolo 371, comma 2, lettera b), puo' essere sempre sentito come testimone quando nei suoi confronti e' stata pronunciata sentenza irrevocabile di proscioglimento, di condanna o di applicazione della pena ai sensi dell'articolo 444.
 
