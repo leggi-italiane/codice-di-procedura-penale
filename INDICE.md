@@ -310,6 +310,7 @@
 - [Capo III SEQUESTRI](altro/chp_XXXVII.md)
 - [Art. 253. · Oggetto e formalita' del sequestro](art-253.md)
 - [Art. 254. · Sequestro di corrispondenza](art-254.md)
+- [Art. 254-bis.](art-254-bis.md)
 - [Art. 255. · Sequestro presso banche](art-255.md)
 - [Art. 256. · Dovere di esibizione e segreti](art-256.md)
 - [Art. 256-bis.](art-256-bis.md)
