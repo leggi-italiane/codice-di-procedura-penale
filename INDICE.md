@@ -318,7 +318,7 @@
 - [Art. 257. · Riesame del decreto di sequestro](art-257.md)
 - [Art. 258. · Copie dei documenti sequestrati](art-258.md)
 - [Art. 259. · Custodia delle cose sequestrate](art-259.md)
-- [Art. 260. · Apposizione dei sigilli alle cose sequestrate Cose deperibili](art-260.md)
+- [Art. 260.](art-260.md)
 - [Art. 261. · Rimozione e riapposizione dei sigilli](art-261.md)
 - [Art. 262. · Durata del sequestro e restituzione delle cose sequestrate](art-262.md)
 - [Art. 263. · Procedimento per la restituzione delle cose sequestrate](art-263.md)

@@ -2,9 +2,9 @@
 
 (Attivita' di coordinamento del procuratore nazionale antimafia).
 
-1. Il procuratore nazionale antimafia esercita le sue funzioni in relazione ai procedimenti per i delitti indicati nell'articolo 51 comma 3-bis. A tal fine dispone della direzione investigativa antimafia e dei servizi centrali e interprovinciali delle forze di polizia e impartisce direttive intese a regolarne l'impiego a fini investigativi.
+1. Il procuratore nazionale antimafia esercita le sue funzioni in relazione ai procedimenti per i delitti indicati nell'articolo 51 comma 3-bis e in relazione ai procedimenti di prevenzione antimafia. A tal fine dispone della direzione investigativa antimafia e dei servizi centrali e interprovinciali delle forze di polizia e impartisce direttive intese a regolarne l'impiego a fini investigativi.
 
-2. Il procuratore nazionale antimafia esercita funzioni di impulso nei confronti dei procuratori distrettuali al fine di rendere effettivo il coordinamento delle attivita' di indagine, di garantire la funzionalita' dell'impiego della polizia giudiziaria nelle sue di- verse articolazioni e di assicurare la completezza e tempestivita' delle investigazioni.
+2. Il procuratore nazionale antimafia esercita funzioni di impulso nei confronti dei procuratori distrettuali al fine di rendere effettivo il coordinamento delle attivita' di indagine, di garantire la funzionalita' dell'impiego della polizia giudiziaria nelle sue diverse articolazioni e di assicurare la completezza e tempestivita' delle investigazioni.
 
 3. Per lo svolgimento delle funzioni attribuitegli dalla legge, il procuratore nazionale antimafia, in particolare:
 
@@ -24,4 +24,4 @@ h) dispone con decreto motivato, reclamabile al procuratore generale presso la c
 
 2) ingiustificata e reiterata violazione dei doveri previsti dall'articolo 371 ai fini del coordinamento delle indagini;
 
-4. Il procuratore nazionale antimafia provvede alla avocazione dopo aver assunto sul luogo le necessarie informazioni personalmente o tramite un magistrato della Direzione nazionale antimafia all'uopo designato. Salvi casi particolari, il procuratore nazionale antimafia o il magistrato da lui designato non puo' delegare per il compimento degli atti di indagine altri uffici del pubblico ministero.
+4. Il procuratore nazionale antimafia provvede alla avocazione dopo aver assunto sul luogo le necessarie informazioni personalmente o tramite un magistrato della Direzione nazionale antimafia all'uopo designato. Salvi casi particolari, il procuratore nazionale antimafia o il magistrato da lui designato non puo' delegare per il compimento degli atti di indagine altri uffici del pubblico ministero. (28)
