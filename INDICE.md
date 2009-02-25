@@ -346,6 +346,8 @@
 - [Art. 281. · Divieto di espatrio](art-281.md)
 - [Art. 282. · Obbligo di presentazione alla polizia giudiziaria](art-282.md)
 - [Art. 282-bis. · (Allontanamento dalla casa familiare).](art-282-bis.md)
+- [Art. 282-ter.](art-282-ter.md)
+- [Art. 282-quater.](art-282-quater.md)
 - [Art. 283. · Divieto e obbligo di dimora](art-283.md)
 - [Art. 284. · Arresti domiciliari](art-284.md)
 - [Art. 285. · Custodia cautelare in carcere](art-285.md)
