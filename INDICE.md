@@ -882,6 +882,8 @@
 - [Art. 738. · Esecuzione conseguente al riconoscimento](art-738.md)
 - [Art. 739. · Divieto di estradizione e di nuovo procedimento](art-739.md)
 - [Art. 740. · Esecuzione della pena pecuniaria e devoluzione di cose confiscate](art-740.md)
+- [Art. 740-bis.](art-740-bis.md)
+- [Art. 740-ter.](art-740-ter.md)
 - [Art. 741. · Procedimento relativo al riconoscimento delle disposizioni civili di sentenze penali straniere](art-741.md)
 - [Capo II ESECUZIONE ALL'ESTERO DI SENTENZE PENALI ITALIANE](altro/chp_C.md)
 - [Art. 742. · Poteri del ministro di grazia e giustizia e presupposti dell'esecuzione all'estero](art-742.md)
