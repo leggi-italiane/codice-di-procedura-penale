@@ -352,6 +352,7 @@
 - [Art. 283. · Divieto e obbligo di dimora](art-283.md)
 - [Art. 284. · Arresti domiciliari](art-284.md)
 - [Art. 285. · Custodia cautelare in carcere](art-285.md)
+- [Art. 285-bis.](art-285-bis.md)
 - [Art. 286. · Custodia cautelare in luogo di cura](art-286.md)
 - [Art. 286-bis.](art-286-bis.md)
 - [Capo III MISURE INTERDITTIVE](altro/chp_XLI.md)
