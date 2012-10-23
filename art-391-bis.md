@@ -24,6 +24,8 @@ f) delle responsabilita' penali conseguenti alla falsa dichiarazione.
 
 5. Per conferire, ricevere dichiarazioni o assumere informazioni da una persona sottoposta ad indagini o imputata nello stesso procedimento, in un procedimento connesso o per un reato collegato, e' dato avviso, almeno ventiquattro ore prima, al suo difensore la cui presenza e' necessaria. Se la persona e' priva di difensore, il giudice, su richiesta del difensore che procede alle investigazioni, dispone la nomina di un difensore di ufficio ai sensi dell'articolo 97.
 
+5-bis. Nei procedimenti per i delitti di cui all'articolo 351, comma 1-ter, il difensore, quando assume informazioni da persone minori, si avvale dell'ausilio di un esperto in psicologia o in psichiatria infantile
+
 6. Le dichiarazioni ricevute e le informazioni assunte in violazione di una delle disposizioni di cui ai commi precedenti non possono essere utilizzate. La violazione di tali disposizioni costituisce illecito disciplinare ed e' comunicata dal giudice che procede all'organo titolare del potere disciplinare.
 
 7. Per conferire, ricevere dichiarazioni o assumere informazioni da persona detenuta, il difensore deve munirsi di specifica autorizzazione del giudice che procede nei confronti della stessa, sentiti il suo difensore ed il pubblico ministero. Prima dell'esercizio dell'azione penale l'autorizzazione e' data dal giudice per le indagini preliminari. Durante l'esecuzione della pena provvede il magistrato di sorveglianza.

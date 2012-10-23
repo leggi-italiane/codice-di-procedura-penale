@@ -1,4 +1,4 @@
-## Art. 282-bis. · (Allontanamento dalla casa familiare).
+## Art. 282-bis. · (Allontanamento dalla casa familiare)
 
 1. Con il provvedimento che dispone l'allontanamento il giudice prescrive all'imputato di lasciare immediatamente la casa familiare, ovvero di non farvi rientro, e di non accedervi senza l'autorizzazione del giudice che procede. L'eventuale autorizzazione puo' prescrivere determinate modalita' di visita.
 
@@ -14,4 +14,4 @@ Essi, anche se assunti successivamente, perdono efficacia se e' revocato o perde
 
 5. Il provvedimento di cui al comma 3 puo' essere modificato se mutano le condizioni dell'obbligato o del beneficiario, e viene revocato se la convivenza riprende.
 
-6. Qualora si proceda per uno dei delitti previsti dagli articoli 570, 571, 600-bis, 600-ter, 600-quater, 609-bis, 609-ter, 609-quater, 609-quinquies e 609-octies del codice penale, commesso in danno dei prossimi congiunti o del convivente, la misura puo' essere disposta anche al di fuori dei limiti di pena previsti dall'articolo 280.
+6. Qualora si proceda per uno dei delitti previsti dagli articoli 570, 571, 600, 600-bis, 600-ter, 600-quater, 600-septies.1, 600-septies.2, 601, 602, 609-bis, 609-ter, 609-quater, 609-quinquies e 609-octies del codice penale, commesso in danno dei prossimi congiunti o del convivente, la misura puo' essere disposta anche al di fuori dei limiti di pena previsti dall'articolo 280.
