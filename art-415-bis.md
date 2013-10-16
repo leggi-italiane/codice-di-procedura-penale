@@ -1,6 +1,6 @@
 ## Art. 415-bis. · (Avviso all'indagato della conclusione delle indagini preliminari)
 
-1. Prima della scadenza del termine previsto dal comma 2 dell'articolo 405, anche se prorogato, il pubblico ministero, se non deve formulare richiesta di archiviazione ai sensi degli articoli 408 e 411, fa notificare alla persona sottoposta alle indagini e al difensore avviso della conclusione delle indagini preliminari.
+1. Prima della scadenza del termine previsto dal comma 2 dell'articolo 405, anche se prorogato, il pubblico ministero, se non deve formulare richiesta di archiviazione ai sensi degli articoli 408 e 411, fa notificare alla persona sottoposta alle indagini e al difensore nonche', quando si procede per i reati di cui agli articoli 572 e 612-bis del codice penale, anche al difensore della persona offesa o, in mancanza di questo, alla persona offesa avviso della conclusione delle indagini preliminari.
 
 2. L'avviso contiene la sommaria enunciazione del fatto per il quale si procede, delle norme di legge che si assumono violate, della data e del luogo del fatto con l'avvertimento che la documentazione relativa alle indagini espletate e' depositata presso la segreteria del pubblico ministero e che l'indagato e il suo difensore hanno facolta' di prenderne visione ed estrarne copia.
 

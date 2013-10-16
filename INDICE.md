@@ -474,6 +474,7 @@
 - [Art. 382. · Stato di flagranza](art-382.md)
 - [Art. 383. · Facolta' di arresto da parte dei privati](art-383.md)
 - [Art. 384. · Fermo di indiziato di delitto](art-384.md)
+- [Art. 384-bis. · (Allontanamento d'urgenza dalla casa familiare).](art-384-bis.md)
 - [Art. 385. · Divieto di arresto o di fermo in determinate circostanze](art-385.md)
 - [Art. 386. · Doveri della polizia giudiziaria in caso di arresto o di fermo](art-386.md)
 - [Art. 387. · Avviso dell'arresto o del fermo ai familiari](art-387.md)
