@@ -357,7 +357,7 @@
 - [Art. 286-bis.](art-286-bis.md)
 - [Capo III MISURE INTERDITTIVE](altro/chp_XLI.md)
 - [Art. 287. · Condizioni di applicabilita' delle misure interdittive](art-287.md)
-- [Art. 288. · Sospensione dall'esercizio della potesta' dei genitori](art-288.md)
+- [Art. 288.](art-288.md)
 - [Art. 289. · Sospensione dall'esercizio di un pubblico ufficio o servizio](art-289.md)
 - [Art. 290. · Divieto temporaneo di esercitare determinate attivita' professionali o imprenditoriali](art-290.md)
 - [Capo IV FORMA ED ESECUZIONE DEI PROVVEDIMENTI](altro/chp_XLII.md)
