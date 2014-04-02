@@ -181,7 +181,7 @@
 - [Art. 141-bis.](art-141-bis.md)
 - [Art. 142. · Nullita' dei verbali](art-142.md)
 - [Titolo IV TRADUZIONE DEGLI ATTI](altro/chp_XXIII.md)
-- [Art. 143. · Nomina dell'interprete](art-143.md)
+- [Articolo 143 · (Diritto all'interprete e alla traduzione di atti fondamentali)](art-143.md)
 - [Art. 144. · Incapacita' e incompatibilita' dell'interprete](art-144.md)
 - [Art. 145. · Ricusazione e astensione dell'interprete](art-145.md)
 - [Art. 146. · Conferimento dell'incarico](art-146.md)
