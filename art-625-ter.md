@@ -4,4 +4,4 @@
 
 2. La richiesta e' presentata, a pena di inammissibilita', personalmente dall'interessato o da un difensore munito di procura speciale autenticata nelle forme dell'articolo 583, comma 3, entro trenta giorni dal momento dell'avvenuta conoscenza del procedimento.
 
-3. Se accoglie la richiesta, la Corte di cassazione revoca la sentenza e dispone la trasmissione degli atti al giudice di primo grado. Si applica l'articolo 489, comma 2
+3. Se accoglie la richiesta, la Corte di cassazione revoca la sentenza e dispone la trasmissione degli atti al giudice di primo grado. Si applica l'articolo 489, comma 2.

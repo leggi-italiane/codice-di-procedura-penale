@@ -4,4 +4,4 @@
 
 2. Quando la notificazione ai sensi del comma 1 non risulta possibile, e sempre che non debba essere pronunciata sentenza a norma dell'articolo 129, il giudice dispone con ordinanza la sospensione del processo nei confronti dell'imputato assente. Si applica l'articolo 18, comma 1, lettera b). Non si applica l'articolo 75, comma 3.
 
-3. Durante la sospensione del processo, il giudice, con le modalita' stabilite per il dibattimento, acquisisce, a richiesta di parte, le prove non rinviabili
+3. Durante la sospensione del processo, il giudice, con le modalita' stabilite per il dibattimento, acquisisce, a richiesta di parte, le prove non rinviabili.
