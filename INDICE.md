@@ -798,6 +798,7 @@
 - [Art. 649. · Divieto di un secondo giudizio](art-649.md)
 - [Art. 650. · Esecutivita' delle sentenze e dei decreti penali](art-650.md)
 - [Art. 651. · Efficacia della sentenza penale di condanna nel giudizio civile o amministrativo di danno](art-651.md)
+- [Art. 651-bis.](art-651-bis.md)
 - [Art. 652. · Efficacia della sentenza penale di assoluzione nel giudizio civile o amministrativo di danno](art-652.md)
 - [Art. 653.](art-653.md)
 - [Art. 654. · Efficacia della sentenza penale di condanna o di assoluzione in altri giudizi civili o amministrativi](art-654.md)
