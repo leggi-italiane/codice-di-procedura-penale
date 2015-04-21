@@ -287,6 +287,7 @@
 - [Art. 233. · Consulenza tecnica fuori dei casi di perizia](art-233.md)
 - [Capo VII DOCUMENTI](altro/chp_XXXIV.md)
 - [Art. 234. · Prova documentale](art-234.md)
+- [Art. 234-bis. · (Acquisizione di documenti e dati informatici).](art-234-bis.md)
 - [Art. 235. · Documenti costituenti corpo del reato](art-235.md)
 - [Art. 236. · Documenti relativi al giudizio sulla personalita'](art-236.md)
 - [Art. 237. · Acquisizione di documenti provenienti dall'imputato](art-237.md)
