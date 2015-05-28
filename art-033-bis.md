@@ -8,7 +8,7 @@ a) delitti indicati nell'articolo 407, comma 2, lettera a), numeri 3), 4) e 5), 
 
 b) delitti previsti dal capo I dei titolo II del libro II del codice penale, esclusi quelli indicati dagli articoli 329, 331, primo comma, 332, 334 e 335;
 
-c) delitti previsti dagli articoli 416, 416-bis, 416-ter, 420, terzo comma, 429, secondo comma, 431, secondo comma, 432, terzo comma, 433, terzo comma, 440, 449, secondo comma, 452, primo comma, numero 2, 513- bis, 564, da 600-bis a 600-sexies puniti con reclusione non inferiore nel massimo a cinque anni, 609-bis, 609-quater e 644 del codice penale;
+c) delitti previsti dagli articoli 416, 416-bis, 416-ter, 420, terzo comma, 429, secondo comma, 431, secondo comma, 432, terzo comma, 433, terzo comma, 433-bis, secondo comma, 440, 449, secondo comma, 452, primo comma, numero 2, 513- bis, 564, da 600-bis a 600-sexies puniti con reclusione non inferiore nel massimo a cinque anni, 609-bis, 609-quater e 644 del codice penale;
 
 d) reati previsti dal Titolo XI del libro V del codice civile, nonche' dalle disposizioni che ne estendono l'applicazione a soggetti diversi da quelli in essi indicati;
 
