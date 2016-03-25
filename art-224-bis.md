@@ -2,7 +2,7 @@
 
 (Provvedimenti del giudice per le perizie che richiedono il compimento di atti idonei ad incidere sulla liberta' personale).
 
-1. Quando si procede per delitto non colposo, consumato o tentato, per il quale la legge stabilisce la pena dell'ergastolo o della reclusione superiore nel massimo a tre anni e negli altri casi espressamente previsti dalla legge, se per l'esecuzione della perizia e' necessario compiere atti idonei ad incidere sulla liberta' personale, quali il prelievo di capelli, di peli o di mucosa del cavo orale su persone viventi ai fini della determinazione del profilo del DNA o accertamenti medici, e non vi e' il consenso della persona da sottoporre all'esame del perito, il giudice, anche d'ufficio, ne dispone con ordinanza motivata l'esecuzione coattiva, se essa risulta assolutamente indispensabile per la prova dei fatti.
+1. Quando si procede per delitto non colposo, consumato o tentato, per il quale la legge stabilisce la pena dell'ergastolo o della reclusione superiore nel massimo a tre anni , per i delitti di cui agli articoli 589-bis e 590-bis del codice penale e negli altri casi espressamente previsti dalla legge, se per l'esecuzione della perizia e' necessario compiere atti idonei ad incidere sulla liberta' personale, quali il prelievo di capelli, di peli o di mucosa del cavo orale su persone viventi ai fini della determinazione del profilo del DNA o accertamenti medici, e non vi e' il consenso della persona da sottoporre all'esame del perito, il giudice, anche d'ufficio, ne dispone con ordinanza motivata l'esecuzione coattiva, se essa risulta assolutamente indispensabile per la prova dei fatti.
 
 2. Oltre a quanto disposto dall'articolo 224, l'ordinanza di cui al comma 1 contiene, a pena di nullita':
 
