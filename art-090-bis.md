@@ -1,10 +1,8 @@
-## Art. 90-bis. · (Informazioni alla persona offesa).
+## Art. 90-bis. · (Informazioni alla persona offesa)
 
 1. Alla persona offesa, sin dal primo contatto con l'autorita' procedente, vengono fornite, in una lingua a lei comprensibile, informazioni in merito:
 
 a) alle modalita' di presentazione degli atti di denuncia o querela, al ruolo che assume nel corso delle indagini e del processo, al diritto ad avere conoscenza della data, del luogo del processo e della imputazione e, ove costituita parte civile, al diritto a ricevere notifica della sentenza, anche per estratto;
-
-b) alla facolta' di ricevere comunicazione dello stato del procedimento e delle iscrizioni di cui all'articolo 335, commi 1 e 2;
 
 c) alla facolta' di essere avvisata della richiesta di archiviazione;
 
@@ -28,4 +26,4 @@ n) alla possibilita' che il procedimento sia definito con remissione di querela 
 
 o) alle facolta' ad essa spettanti nei procedimenti in cui l'imputato formula richiesta di sospensione del procedimento con messa alla prova o in quelli in cui e' applicabile la causa di esclusione della punibilita' per particolare tenuita' del fatto;
 
-p) alle strutture sanitarie presenti sul territorio, alle case famiglia, ai centri antiviolenza e alle case rifugio
+p) alle strutture sanitarie presenti sul territorio, alle case famiglia, ai centri antiviolenza e alle case rifugio.
