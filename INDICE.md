@@ -681,6 +681,7 @@
 - [Art. 535. · Condanna alle spese](art-535.md)
 - [Art. 536. · Pubblicazione della sentenza come effetto della condanna](art-536.md)
 - [Art. 537. · Pronuncia sulla falsita' di documenti](art-537.md)
+- [Art. 537-bis. · Indegnita' a succedere](art-537-bis.md)
 - [Sezione III Decisione sulle questioni civili](altro/chp_LXXVI.md)
 - [Art. 538. · Condanna per la responsabilita' civile](art-538.md)
 - [Art. 539. · Condanna generica ai danni e provvisionale](art-539.md)
