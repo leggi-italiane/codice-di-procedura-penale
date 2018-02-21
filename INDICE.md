@@ -502,7 +502,7 @@
 - [Art. 391-novies.](art-391-novies.md)
 - [Art. 391-decies.](art-391-decies.md)
 - [Titolo VII INCIDENTE PROBATORIO](altro/chp_LVII.md)
-- [Art. 392.](art-392.md)
+- [Art. 392. · Casi](art-392.md)
 - [Art. 393.](art-393.md)
 - [Art. 394. · Richiesta della persona offesa](art-394.md)
 - [Art. 395. · Presentazione e notificazione della richiesta](art-395.md)
