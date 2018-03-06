@@ -745,6 +745,7 @@
 - [Art. 592. · Condanna alle spese nei giudizi di impugnazione](art-592.md)
 - [Titolo II APPELLO](altro/chp_LXXXIII.md)
 - [Art. 593.](art-593.md)
+- [Art. 593-bis. · (Appello del pubblico ministero).](art-593-bis.md)
 - [Art. 595. · Appello incidentale](art-595.md)
 - [Art. 596. · Giudice competente](art-596.md)
 - [Art. 597. · Cognizione del giudice di appello](art-597.md)
