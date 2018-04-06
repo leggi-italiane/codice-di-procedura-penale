@@ -24,13 +24,13 @@ i) delitti previsti dalla legge 20 giugno 1952, n. 645, attuativa della XII disp
 
 i-bis) delitti previsti dall'articolo 291-quater del testo unico approvato con decreto del Presidente della Repubblica 23 gennaio 1973, n. 43.
 
-l) delitto previsto dall'articolo 18 della legge 22 maggio 1978, n. 194, in materia di interruzione volontaria della gravidanza;
+l) delitto previsto dall'articolo 593-ter del codice penale;
 
 m) delitto previsto dall'articolo 2 della legge 25 gennaio 1982, n. 17, in materia di associazioni segrete;
 
 n) delitto previsto dall'articolo 29 secondo comma, della legge 13 settembre 1982, n. 646, in materia di misure di prevenzione;
 
-o) delitto previsto dall'articolo 12-quinquies, comma 1, del decreto- legge 8 giugno 1992, n. 306, convertito, con modificazioni, dalla legge 7 agosto 1992, n. 356, in materia di trasferimento fraudolento di valori;
+o) delitto previsto dall'articolo 512-bis del codice penale;
 
 p) delitti previsti dall'articolo 6, commi 3 e 4, del decreto-legge 26 aprile 1993, n. 122, convertito, con modificazione, dalla legge 25 giugno 1993, n. 205, in materia di discriminazione razziale, etnica e religiosa;
 

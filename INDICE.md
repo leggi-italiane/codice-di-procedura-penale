@@ -729,6 +729,7 @@
 - [Art. 575. · Impugnazione del responsabile civile e della persona civilmente obbligata per la pena pecuniaria](art-575.md)
 - [Art. 576. · Impugnazione della parte civile e del querelante](art-576.md)
 - [Art. 578. · Decisione sugli effetti civili nel caso di estinzione del reato per amnistia o per prescrizione](art-578.md)
+- [art. 578-bis](art-578-bis.md)
 - [Art. 579. · Impugnazione di sentenze che dispongono misure di sicurezza](art-579.md)
 - [Art. 580.](art-580.md)
 - [Art. 581. · (Forma dell'impugnazione).](art-581.md)
