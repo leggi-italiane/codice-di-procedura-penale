@@ -1,4 +1,4 @@
-## Art. 493-bis. · (Trascrizione delle intercettazioni).
+## Art. 493-bis. · (Trascrizione delle intercettazioni)
 
 1. Il giudice dispone, su richiesta delle parti, la trascrizione delle registrazioni ovvero la stampa in forma intellegibile delle informazioni contenute nei flussi di comunicazioni informatiche o telematiche acquisite.
 

@@ -1,4 +1,4 @@
-## Art. 268-ter. · (Acquisizione al fascicolo delle indagini).
+## Art. 268-ter. · (Acquisizione al fascicolo delle indagini)
 
 1. L'acquisizione delle comunicazioni o conversazioni utilizzate, nel corso delle indagini preliminari, per l'adozione di una misura cautelare e' disposta dal pubblico ministero, con inserimento dei verbali e degli atti ad esse relativi nel fascicolo di cui all'articolo 373, comma 5.
 

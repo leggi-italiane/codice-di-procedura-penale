@@ -1,4 +1,4 @@
-## Art. 268-bis. · (Deposito di verbali e registrazioni).
+## Art. 268-bis. · (Deposito di verbali e registrazioni)
 
 1. Entro cinque giorni dalla conclusione delle operazioni, il pubblico ministero deposita le annotazioni, i verbali e le registrazioni, unitamente ai decreti che hanno disposto, autorizzato, convalidato o prorogato l'intercettazione, e forma l'elenco delle comunicazioni o conversazioni e dei flussi di comunicazioni informatiche o telematiche rilevanti a fini di prova.
 

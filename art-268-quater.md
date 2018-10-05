@@ -1,4 +1,4 @@
-## Art. 268-quater. · (Termini e modalita' della decisione del giudice).
+## Art. 268-quater. · (Termini e modalita' della decisione del giudice)
 
 1. Decorsi cinque giorni dalla presentazione delle richieste, il giudice dispone con ordinanza, emessa in camera di consiglio senza l'intervento del pubblico ministero e dei difensori, l'acquisizione delle conversazioni e comunicazioni indicate dalle parti, salvo che siano manifestamente irrilevanti, e ordina, anche d'ufficio, lo stralcio delle registrazioni e dei verbali di cui e' vietata l'utilizzazione. A tal fine puo' procedere all'ascolto delle conversazioni e comunicazioni.
 
