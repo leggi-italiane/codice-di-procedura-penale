@@ -487,6 +487,7 @@
 - [Art. 385. · Divieto di arresto o di fermo in determinate circostanze](art-385.md)
 - [Art. 386. · Doveri della polizia giudiziaria in caso di arresto o di fermo](art-386.md)
 - [Art. 387. · Avviso dell'arresto o del fermo ai familiari](art-387.md)
+- [Art. 387-bis. · (Adempimenti della polizia giudiziaria nel caso di arresto o di fermo di madre di prole di minore eta').](art-387-bis.md)
 - [Art. 388. · Interrogatorio dell'arrestato o del fermato](art-388.md)
 - [Art. 389. · Casi di immediata liberazione dell'arrestato o del fermato](art-389.md)
 - [Art. 390. · Richiesta di convalida dell'arresto o del fermo](art-390.md)
