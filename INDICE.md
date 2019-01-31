@@ -368,6 +368,7 @@
 - [Art. 287. · Condizioni di applicabilita' delle misure interdittive](art-287.md)
 - [Art. 288.](art-288.md)
 - [Art. 289. · Sospensione dall'esercizio di un pubblico ufficio o servizio](art-289.md)
+- [Art. 289-bis. · (Divieto temporaneo di contrattare con la pubblica amministrazione).](art-289-bis.md)
 - [Art. 290. · Divieto temporaneo di esercitare determinate attivita' professionali o imprenditoriali](art-290.md)
 - [Capo IV FORMA ED ESECUZIONE DEI PROVVEDIMENTI](altro/chp_XLII.md)
 - [Art. 291. · Procedimento applicativo](art-291.md)
