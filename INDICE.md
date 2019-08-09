@@ -124,7 +124,7 @@
 - [Titolo VI PERSONA OFFESA DAL REATO](altro/chp_XVIII.md)
 - [Art. 90. · Diritti e facolta' della persona offesa dal reato](art-090.md)
 - [Art. 90-bis. · (Informazioni alla persona offesa)](art-090-bis.md)
-- [Art. 90-ter. · (Comunicazioni dell'evasione e della scarcerazione).](art-090-ter.md)
+- [Art. 90-ter. · (Comunicazioni dell'evasione e della scarcerazione)](art-090-ter.md)
 - [Art. 90-quater. · (Condizione di particolare vulnerabilita').](art-090-quater.md)
 - [Art. 91. · Diritti e facolta' degli enti e delle associazioni rappresentativi di interessi lesi dal reato](art-091.md)
 - [Art. 92. · Consenso della persona offesa](art-092.md)

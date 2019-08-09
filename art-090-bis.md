@@ -4,6 +4,8 @@
 
 a) alle modalita' di presentazione degli atti di denuncia o querela, al ruolo che assume nel corso delle indagini e del processo, al diritto ad avere conoscenza della data, del luogo del processo e della imputazione e, ove costituita parte civile, al diritto a ricevere notifica della sentenza, anche per estratto;
 
+b) alla facolta' di ricevere comunicazione del procedimento e delle iscrizioni di cui all'articolo 335, commi 1, 2 e 3-ter;
+
 c) alla facolta' di essere avvisata della richiesta di archiviazione;
 
 d) alla facolta' di avvalersi della consulenza legale e del patrocinio a spese dello Stato;
@@ -26,4 +28,4 @@ n) alla possibilita' che il procedimento sia definito con remissione di querela 
 
 o) alle facolta' ad essa spettanti nei procedimenti in cui l'imputato formula richiesta di sospensione del procedimento con messa alla prova o in quelli in cui e' applicabile la causa di esclusione della punibilita' per particolare tenuita' del fatto;
 
-p) alle strutture sanitarie presenti sul territorio, alle case famiglia, ai centri antiviolenza e alle case rifugio.
+p) alle strutture sanitarie presenti sul territorio, alle case famiglia, ai centri antiviolenza , alle case rifugio e ai servizi di assistenza alle vittime di reato.
