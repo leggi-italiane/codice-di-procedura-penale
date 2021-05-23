@@ -257,6 +257,7 @@
 - [Art. 204. · Esclusione del segreto](art-204.md)
 - [Art. 205. · Assunzione della testimonianza del Presidente della Repubblica e di grandi ufficiali dello Stato](art-205.md)
 - [Art. 206. · Assunzione della testimonianza di agenti diplomatici](art-206.md)
+- [Art. 206-bis. · (Assunzione della testimonianza di cardinali).](art-206-bis.md)
 - [Art. 207. · Testimoni sospettati di falsita' o reticenza Testimoni renitenti](art-207.md)
 - [Capo II ESAME DELLE PARTI](altro/chp_XXIX.md)
 - [Art. 208. · Richiesta dell'esame](art-208.md)
