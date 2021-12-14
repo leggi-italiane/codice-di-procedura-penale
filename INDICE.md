@@ -153,6 +153,7 @@
 - [Art. 113. · Ricostituzione di atti](art-113.md)
 - [Art. 114. · Divieto di pubblicazione di atti e di immagini](art-114.md)
 - [Art. 115. · Violazione del divieto di pubblicazione](art-115.md)
+- [Art. 115-bis. · (Garanzia della presunzione di innocenza).](art-115-bis.md)
 - [Art. 116. · Copie, estratti e certificati](art-116.md)
 - [Art. 117. · Richiesta di copie di atti e di informazioni da parte del pubblico ministero](art-117.md)
 - [Art. 118. · Richiesta di copie di atti e di informazioni da parte del ministro dell'interno](art-118.md)
