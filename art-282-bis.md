@@ -10,7 +10,7 @@ Puo' ordinare, se necessario, che l'assegno sia versato direttamente al benefici
 
 4. I provvedimenti di cui ai commi 2 e 3 possono essere assunti anche successivamente al provvedimento di cui al comma 1, sempre che questo non sia stato revocato o non abbia comunque perduto efficacia.
 
-Essi, anche se assunti successivamente, perdono efficacia se e' revocato o perde comunque efficacia il provvedimento di cui al comma 1. Il provvedimento di cui al comma 3, se a favore del coniuge o dei figli, perde efficacia, inoltre, qualora sopravvenga l'ordinanza prevista dall'articolo 708 del codice di procedura civile ovvero altro provvedimento del giudice civile in ordine ai rapporti economico-patrimoniali tra i coniugi ovvero al mantenimento dei figli.
+Essi, anche se assunti successivamente, perdono efficacia se e' revocato o perde comunque efficacia il provvedimento di cui al comma 1. Il provvedimento di cui al comma 3, se a favore del coniuge o dei figli, perde efficacia, inoltre, qualora sopravvenga un provvedimento del giudice civile in ordine ai rapporti economico-patrimoniali tra i coniugi ovvero al mantenimento dei figli.
 
 5. Il provvedimento di cui al comma 3 puo' essere modificato se mutano le condizioni dell'obbligato o del beneficiario, e viene revocato se la convivenza riprende.
 
