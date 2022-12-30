@@ -1,1 +1,1 @@
-## Sezione II Sentenza di condanna
+## Capo II DECISIONE Sezione I Sentenza di proscioglimento
