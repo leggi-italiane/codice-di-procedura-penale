@@ -1,4 +1,4 @@
-## Art. 407-bis. · (Inizio dell'azione penale. Forme e termini).
+## Art. 407-bis. · (Inizio dell'azione penale. Forme e termini)
 
 1. Il pubblico ministero, quando non deve richiedere l'archiviazione, esercita l'azione penale, formulando l'imputazione, nei casi previsti nei titoli II, III, IV, V e V- bis del libro VI ovvero con richiesta di rinvio a giudizio.
 

@@ -1,4 +1,4 @@
-## Art. 415-ter. · (Diritti e facolta' dell'indagato e della persona offesa in caso di inosservanza dei termini per la conclusione delle indagini preliminari).
+## Art. 415-ter. · (Diritti e facolta' dell'indagato e della persona offesa in caso di inosservanza dei termini per la conclusione delle indagini preliminari)
 
 1. Salvo quanto previsto dal comma 4, alla scadenza dei termini di cui all'articolo 407-bis, comma 2, se il pubblico ministero non ha disposto la notifica dell'avviso della conclusione delle indagini preliminari, ne' ha esercitato l'azione penale o richiesto l'archiviazione, la documentazione relativa alle indagini espletate e' depositata in segreteria. Alla persona sottoposta alle indagini e alla persona offesa che, nella notizia di reato o successivamente, abbia dichiarato di volere essere informata della conclusione delle indagini e' altresi' immediatamente notificato avviso dell'avvenuto deposito e della facolta' di esaminarla ed estrarne copia. L'avviso contiene altresi' l'indicazione della facolta' di cui al comma 3.
 

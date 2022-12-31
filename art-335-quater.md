@@ -1,4 +1,4 @@
-## Art. 335-quater. · (Accertamento della tempestivita' dell'iscrizione nel registro delle notizie di reato).
+## Art. 335-quater. · (Accertamento della tempestivita' dell'iscrizione nel registro delle notizie di reato)
 
 1. La persona sottoposta alle indagini puo' chiedere al giudice di accertare la tempestivita' dell'iscrizione nel registro di cui all'articolo 335 della notizia di reato che la riguarda e del suo nome, con richiesta di retrodatazione che indichi, a pena di inammissibilita', le ragioni che la sorreggono e gli atti del procedimento dai quali e' desunto il ritardo.
 
