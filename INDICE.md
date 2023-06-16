@@ -103,7 +103,7 @@
 - [Art. 70. · Accertamenti sulla capacita' dell'imputato](art-070.md)
 - [Art. 71. · Sospensione del procedimento per incapacita' dell'imputato](art-071.md)
 - [Art. 72. · Revoca dell'ordinanza di sospensione](art-072.md)
-- [Art. 72-bis. · (Definizione del procedimento per incapacita' irreversibile dell'imputato).](art-072-bis.md)
+- [Art. 72-bis. · (Definizione del procedimento per incapacita' irreversibile dell'imputato)](art-072-bis.md)
 - [Art. 73. · Provvedimenti cautelari](art-073.md)
 - [Titolo V PARTE CIVILE, RESPONSABILE CIVILE E CIVILMENTE OBBLIGATO PER LA PENA PECUNIARIA](altro/chp_XVII.md)
 - [Art. 74. · Legittimazione all'azione civile](art-074.md)
