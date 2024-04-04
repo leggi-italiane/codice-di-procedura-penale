@@ -1,6 +1,6 @@
-## Art. 133-ter. · (Modalita' e garanzie della partecipazione a distanza
+## Art. 133-ter. · (Modalita' e garanzie della partecipazione a distanza)
 
-1. L'autorita' giudiziaria, quando dispone che un atto sia compiuto a distanza o che una o piu' parti partecipino a distanza al compimento di un atto o alla celebrazione di un'udienza, provvede con decreto motivato. Quando non e' emesso in udienza, il decreto e' notificato o comunicato alle parti unitamente al provvedimento che fissa la data per il compimento dell'atto o la celebrazione dell'udienza e, in ogni caso, almeno tre giorni prima della data suddetta. Il decreto e' comunicato anche alle autorita' interessate.
+1. L'autorita' giudiziaria, quando dispone che un atto sia compiuto a distanza o che una o piu' parti partecipino a distanza al compimento di un atto o alla celebrazione di un'udienza, provvede con decreto motivato. Quando non e' emesso in udienza, il decreto e' notificato o comunicato alle parti unitamente al provvedimento che fissa la data per il compimento dell'atto o la celebrazione dell'udienza ..., almeno tre giorni prima della data suddetta , salvo i casi di urgenza, ferma restando l'esigenza di garantire al difensore l'esercizio delle facolta' di cui al comma 7. Il decreto e' comunicato anche alle autorita' interessate.
 
 2. Nei casi di cui al comma 1 e' attivato un collegamento audiovisivo tra l'aula di udienza o l'ufficio giudiziario e il luogo in cui si trovano le persone che compiono l'atto o che partecipano all'udienza a distanza. Il luogo in cui si trovano le persone che compiono l'atto o che partecipano all'udienza a distanza e' equiparato all'aula di udienza.
 

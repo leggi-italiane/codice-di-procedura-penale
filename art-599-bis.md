@@ -1,8 +1,6 @@
 ## Art. 599-bis. · (Concordato anche con rinuncia ai motivi di appello)
 
-1. Le parti possono dichiarare di concordare sull'accoglimento, in tutto o in parte, dei motivi di appello, con rinuncia agli altri eventuali motivi. Se i motivi dei quali viene chiesto l'accoglimento comportano una nuova determinazione della pena, il pubblico ministero, l'imputato e la persona civilmente obbligata per la pena pecuniaria indicano al giudice anche la pena sulla quale sono d'accordo. La dichiarazione e la rinuncia sono presentate nelle forme previste dall'articolo 589 e nel termine, previsto a pena di
-
-decadenza, di quindici giorni prima dell'udienza.
+1. Le parti possono dichiarare di concordare sull'accoglimento, in tutto o in parte, dei motivi di appello, con rinuncia agli altri eventuali motivi. Se i motivi dei quali viene chiesto l'accoglimento comportano una nuova determinazione della pena o la sostituzione della pena detentiva con una delle pene sostitutive di cui all'articolo 53 della legge 24 novembre 1981, n. 689, il pubblico ministero, l'imputato e la persona civilmente obbligata per la pena pecuniaria indicano al giudice anche la pena sulla quale sono d'accordo. La dichiarazione e la rinuncia sono presentate nelle forme previste dall'articolo 589 e nel termine, previsto a pena di decadenza, di quindici giorni prima dell'udienza. Nell'ipotesi di sostituzione della pena detentiva con una pena sostitutiva di cui all'articolo 53 della legge 24 novembre 1981, n. 689, si applicano le disposizioni di cui all'articolo 598-bis, ma il consenso dell'imputato e' espresso, a pena di decadenza, nel termine di quindici giorni prima dell'udienza.
 
 2. COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 150.
 
@@ -14,7 +12,9 @@ udienza.
 
 prosecuzione del giudizio.
 
-3-ter. La richiesta e la rinuncia ai motivi non hanno effetto se la corte decide in modo difforme dall'accordo.
+3-ter. La richiesta e la rinuncia ai motivi non hanno effetto se
+
+la corte decide in modo difforme dall'accordo.
 
 4. Fermo restando quanto previsto dal comma 1 dell'articolo 53, il procuratore generale presso la corte di appello, sentiti i magistrati dell'ufficio e i procuratori della Repubblica del distretto, indica i criteri idonei a orientare la valutazione dei magistrati del pubblico ministero nell'udienza, tenuto conto della tipologia dei reati e
 
