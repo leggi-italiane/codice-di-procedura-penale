@@ -534,7 +534,7 @@
 - [Art. 404. · Efficacia dell'incidente probatorio nei confronti della parte civile](art-404.md)
 - [Titolo VIII CHIUSURA DELLE INDAGINI PRELIMINARI](altro/chp_LIX.md)
 - [Art. 405. · Termini per la conclusione delle indagini preliminari.](art-405.md)
-- [Art. 406.](art-406.md)
+- [Art. 406. · (Proroga dei termini)](art-406.md)
 - [Art. 407. · Termini di durata massima delle indagini preliminari](art-407.md)
 - [Art. 407-bis. · (Inizio dell'azione penale. Forme e termini)](art-407-bis.md)
 - [Art. 408. · Richiesta di archiviazione per infondatezza della notizia di reato](art-408.md)
