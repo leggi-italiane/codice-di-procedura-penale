@@ -496,7 +496,7 @@
 - [Art. 380. · Arresto obbligatorio in flagranza](art-380.md)
 - [Art. 381. · Arresto facoltativo in flagranza](art-381.md)
 - [Art. 382. · Stato di flagranza](art-382.md)
-- [Art. 382-bis. · (Arresto in flagranza differita).](art-382-bis.md)
+- [Art. 382-bis. · (Arresto in flagranza differita)](art-382-bis.md)
 - [Art. 383. · Facolta' di arresto da parte dei privati](art-383.md)
 - [Art. 384. · Fermo di indiziato di delitto](art-384.md)
 - [Art. 384-bis. · (Allontanamento d'urgenza dalla casa familiare)](art-384-bis.md)
