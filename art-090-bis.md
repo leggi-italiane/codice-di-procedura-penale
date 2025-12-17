@@ -18,6 +18,8 @@ c) alla facolta' di essere avvisata della richiesta di archiviazione;
 
 d) alla facolta' di avvalersi della consulenza legale e del patrocinio a spese dello Stato;
 
+d-bis) al diritto di essere avvisata, quando si procede per taluno dei delitti di cui all'articolo 444, comma 1-quater, della presentazione fuori udienza della richiesta di applicazione della pena di cui all'articolo 444 e della facolta' di presentare memorie e deduzioni in relazione alla richiesta medesima nonche' a quella formulata in udienza ai sensi degli articoli 446, comma 2, e 554-ter, comma 2;
+
 e) alle modalita' di esercizio del diritto all'interpretazione e alla traduzione di atti del procedimento;
 
 f) alle eventuali misure di protezione che possono essere disposte in suo favore;
@@ -32,7 +34,7 @@ l) alle modalita' di rimborso delle spese sostenute in relazione alla partecipaz
 
 m) alla possibilita' di chiedere il risarcimento dei danni derivanti da reato;
 
-n) alla possibilita' che il procedimento sia definito con remissione di querela di cui all'articolo 152 del codice penale, ove possibile ...;
+n) alla possibilita' che il procedimento sia definito con remissione di querela di cui all'articolo 152 del codice penale, ove possibile;
 
 n-bis) al fatto che la mancata comparizione senza giustificato motivo della persona offesa che abbia proposto querela all'udienza alla quale sia stata citata in qualita' di testimone comporta la remissione tacita di querela;
 
