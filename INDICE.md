@@ -475,6 +475,7 @@
 - [Art. 358. · Attivita' di indagine del pubblico ministero](art-358.md)
 - [Art. 359. · Consulenti tecnici del pubblico ministero](art-359.md)
 - [Art. 359-bis.](art-359-bis.md)
+- [art. 359-ter](art-359-ter.md)
 - [Art. 360. · Accertamenti tecnici non ripetibili](art-360.md)
 - [Art. 361. · Individuazione di persone e di cose](art-361.md)
 - [Art. 362. · Assunzione di informazioni](art-362.md)
