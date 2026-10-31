@@ -708,6 +708,7 @@
 - [Art. 534. · Condanna del civilmente obbligato per la pena pecuniaria](art-534.md)
 - [Art. 535. · Condanna alle spese](art-535.md)
 - [Art. 536. · Pubblicazione della sentenza come effetto della condanna](art-536.md)
+- [Art. 536-bis. · (Disposizioni in materia di confisca per equivalente).](art-536-bis.md)
 - [Art. 537. · Pronuncia sulla falsita' di documenti](art-537.md)
 - [Art. 537-bis. · Indegnita' a succedere](art-537-bis.md)
 - [Sezione III Decisione sulle questioni civili](altro/chp_LXXVII.md)
